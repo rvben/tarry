@@ -16,5 +16,5 @@ jobs:
           components: clippy, rustfmt
       - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
-          tool: cargo-nextest
+          tool: cargo-nextest@0.9.143
       - run: make check
